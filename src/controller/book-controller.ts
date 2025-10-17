@@ -1,11 +1,11 @@
 import { Request, Response } from "express";
-import { bookService } from "../service/book-service";
+import { createBookService } from "../service/book-service";
 
-export async function bookController(req: Request, res: Response){
+export async function createBookController(req: Request, res: Response){
     try{
         const {title, author, slug} = req.body;
 
-        await bookService({
+        await createBookService({
             title,
             author,
             slug,

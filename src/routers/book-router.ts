@@ -1,8 +1,8 @@
 import { Router } from "express";
-import { bookController } from "../controller/book-controller";
+import { createBookController } from "../controller/book-controller";
 
 const router = Router();
 
-router.post("/", bookController);
+router.post("/", createBookController);
 
 export default router;
